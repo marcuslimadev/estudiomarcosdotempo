@@ -1,0 +1,11 @@
+id: ep01
+title: O Trabalho Fácil
+target_duration_seconds: 60
+status: preproduction
+shots:
+  - {id: shot01, position: 1, title: Tomada 1, duration_seconds: 10, method: static, location_id: school_gate_v1, action: Ação pendente de roteiro técnico oficial.}
+  - {id: shot02, position: 2, title: Tomada 2, duration_seconds: 10, method: parallax, location_id: classroom_v1, action: Ação pendente de roteiro técnico oficial.}
+  - {id: shot03, position: 3, title: Tomada 3, duration_seconds: 10, method: image_to_video, location_id: classroom_v1, action: Cecília segura uma folha em branco com concentração pensativa.}
+  - {id: shot04, position: 4, title: Tomada 4, duration_seconds: 10, method: image_to_video, location_id: classroom_v1, action: Ação pendente de roteiro técnico oficial.}
+  - {id: shot05, position: 5, title: Tomada 5, duration_seconds: 10, method: transition, location_id: school_gate_v1, action: Ação pendente de roteiro técnico oficial.}
+  - {id: shot06, position: 6, title: Tomada 6, duration_seconds: 10, method: freeze_frame, location_id: bus_v1, action: Ação pendente de roteiro técnico oficial.}

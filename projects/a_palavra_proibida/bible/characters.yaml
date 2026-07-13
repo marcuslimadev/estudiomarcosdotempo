@@ -1,0 +1,28 @@
+characters:
+  - id: cecilia
+    name: Cecília
+    canonical_age: 9
+    appearance:
+      skin: medium_brown
+      eyes: dark_brown
+      hair: long_dark_curly
+      persistent_props: [pink_backpack, yellow_pencil]
+    status: pending_approval
+    wardrobe:
+      id: school_uniform_blue_v1
+      name: Uniforme escolar azul
+      description: Uniforme escolar azul canônico de Cecília.
+      approved: false
+  - id: cristine
+    name: Cristine
+    canonical_age: 37
+    appearance:
+      hair: messy_bun
+      shirt: olive_green
+      blazer: charcoal_gray
+    status: pending_approval
+    wardrobe:
+      id: cristine_school_v1
+      name: Figurino escolar de Cristine
+      description: Camisa verde-oliva e blazer cinza-chumbo.
+      approved: false

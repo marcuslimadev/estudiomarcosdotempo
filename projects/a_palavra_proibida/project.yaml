@@ -1,0 +1,9 @@
+id: a_palavra_proibida
+title: A Palavra Proibida
+author: Marcus Lima
+format: vertical_microdrama
+aspect_ratio: "9:16"
+output_width: 1080
+output_height: 1920
+target_duration_seconds: 60
+language: pt-BR

@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS marcos_do_tempo CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE IF NOT EXISTS marcos_do_tempo_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER IF NOT EXISTS 'marcos_studio'@'localhost' IDENTIFIED BY 'ALTERAR_SENHA_FORTE';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES, DROP
+ON marcos_do_tempo.* TO 'marcos_studio'@'localhost';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES, DROP
+ON marcos_do_tempo_test.* TO 'marcos_studio'@'localhost';
+FLUSH PRIVILEGES;

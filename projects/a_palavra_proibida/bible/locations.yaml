@@ -1,0 +1,13 @@
+locations:
+  - id: classroom_v1
+    name: Sala de aula
+    description: Sala de uma escola pública brasileira em Belo Horizonte.
+    status: pending_approval
+  - id: school_gate_v1
+    name: Portão da escola
+    description: Portão de uma escola pública brasileira.
+    status: pending_approval
+  - id: bus_v1
+    name: Ônibus
+    description: Ônibus urbano brasileiro em Belo Horizonte.
+    status: pending_approval
